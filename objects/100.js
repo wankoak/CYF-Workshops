@@ -5,6 +5,7 @@
 const person1 = {
     "name": "Abdi",
     "location": "London",
+    "job": "Front-End Developer",
     "id_number": 17,
 };
 
